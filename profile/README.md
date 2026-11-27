@@ -3,7 +3,7 @@
 # STUDIO 2201
 
 **Independent engineering studio — websites, custom tools, real-world AI, and private infrastructure.**
-*Backed by 17 public open-source repositories · Wayland GNOME & pure `std::` Rust · Strictly &le; 256 LOC per file*
+*Backed by 14 active public repositories · Wayland GNOME & pure `std::` Rust · Strictly &le; 256 LOC per file*
 
 [![Website](https://img.shields.io/badge/studio2201.com-1b5e4a?style=for-the-badge)](https://studio2201.com)
 [![Contact](https://img.shields.io/badge/hello%40studio2201.com-b45b36?style=for-the-badge)](https://studio2201.com/#contact)
@@ -61,32 +61,25 @@ gnome-extensions enable <ext>@studio2201.github.io
 
 ## 03 · GitHub CI/CD Actions & Supply-Chain Security
 
-Five fail-closed supply-chain & post-quantum security gates written in **pure `std::` Rust** (zero `crates.io` dependencies), orchestrated by [`studio2201/studio2201`](https://github.com/studio2201/studio2201) and [`studio2201/cli`](https://github.com/studio2201/cli) (`v0.1.8`).
+Five independent, fail-closed GitHub Actions written in **pure `std::` Rust** (zero `crates.io` dependencies) — each runs standalone as `studio2201/<tool>@v1` with pinned, SHA-256-verified release binaries:
 
-| Tool | Question Answered | Latest | Page |
+| Action | Question Answered | Latest | Page |
 | :--- | :--- | :---: | :---: |
-| [**Snip**](https://github.com/studio2201/snip) | *Did the AI leak secrets, PII, or broken RLS in this diff?* | `v0.2.9` | [studio2201.com/snip](https://studio2201.com/snip) |
-| [**Vigil**](https://github.com/studio2201/vigil) | *How much of our risk comes from abandoned dependencies?* | `v0.2.11` | [studio2201.com/vigil](https://studio2201.com/vigil) |
+| [**Snip**](https://github.com/studio2201/snip) | *Did the diff leak secrets, broken RLS, or wildcard CORS?* | `v0.2.9` | [studio2201.com/snip](https://studio2201.com/snip) |
+| [**Vigil**](https://github.com/studio2201/vigil) | *Do our manifests contain abandoned dependencies?* | `v0.2.11` | [studio2201.com/vigil](https://studio2201.com/vigil) |
 | [**Aegis**](https://github.com/studio2201/aegis) | *Which RSA/ECC lines block our 2030 Post-Quantum migration?* | `v0.2.10` | [studio2201.com/aegis](https://studio2201.com/aegis) |
-| [**Proven**](https://github.com/studio2201/proven) | *Does this binary byte-match its ML-DSA-65 attested source?* | `v0.2.9` | [studio2201.com/proven](https://studio2201.com/proven) |
-| [**Boneyard**](https://github.com/studio2201/boneyard) | *Which repositories in our org are quietly accumulating debt?* | `v0.2.9` | [studio2201.com/boneyard](https://studio2201.com/boneyard) |
-| [**Canary**](https://github.com/studio2201/canary) | *Negative failure testbed proving every gate fails closed* | — | [studio2201.com/canary](https://studio2201.com/canary) |
-
-```bash
-cargo install --git https://github.com/studio2201/cli && studio2201 install all && studio2201 check
-```
+| [**Proven**](https://github.com/studio2201/proven) | *Does this binary match its SHA-256 & Merkle attestation?* | `v0.2.9` | [studio2201.com/proven](https://studio2201.com/proven) |
+| [**Boneyard**](https://github.com/studio2201/boneyard) | *Which repositories in our org are accumulating debt?* | `v0.2.9` | [studio2201.com/boneyard](https://studio2201.com/boneyard) |
 
 ```yaml
-- uses: studio2201/studio2201@v1
-  with:
-    tools: 'all'
-    fail-on: 'block'
+# Example: .github/workflows/snip.yml
+- uses: studio2201/snip@v1
 ```
 
 ---
 
 ## 04 · Engineering Doctrine
 
-1. **The Page Rule (`<= 256` LOC)**: Every source file across all **17 public repositories** fits on a single human-auditable page.
+1. **The Page Rule (`<= 256` LOC)**: Every source file across all **14 active public repositories** fits on a single human-auditable page.
 2. **Zero External Bloat**: Pure `std::` Rust in CI/CD security tools; zero external subprocesses or npm dependencies in GNOME extensions and static web portals.
-3. **Fail-Closed Verification**: Automated CI gates (`shexli`, headless GJS/GTK4 behavioral checks, and `canary` negative testbeds) guard every commit.
+3. **Fail-Closed Verification**: Automated CI gates (`shexli`, headless GJS/GTK4 behavioral checks, and pinned SHA-256 release verification) guard every commit.
