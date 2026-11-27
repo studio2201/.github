@@ -10,6 +10,12 @@
 [![CI/CD Gate](https://img.shields.io/badge/CI%2FCD%20Actions-5%2F5%20Verified-2f6f5e?style=for-the-badge&logo=githubactions)](https://studio2201.com/agents)
 [![Tuition Not Coffee](https://img.shields.io/badge/Sponsor-Tuition%2C%20Not%20Coffee%20%F0%9F%8E%93-2ec27e?style=for-the-badge)](https://ubermetroid.github.io/tuition-not-coffee)
 
+<p align="center">
+  <a href="https://necrometer.dev/?u=studio2201">
+    <img src="necrometer.svg" alt="Necrometer — studio2201" width="495">
+  </a>
+</p>
+
 [**🌐 Explore studio2201.com**](https://studio2201.com) · [**🧩 GNOME Desktop Suite**](#-01--gnome-shell-desktop-suite-wayland-4550) · [**🛡️ GitHub CI/CD Actions**](#-02--github-cicd-actions--supply-chain-security) · [**⚡ Webpages & Portals**](#-03--webpages-microsites--interactive-portals) · [**📜 Engineering Doctrine**](#-04--immutable-engineering-constitution)
 
 </div>
