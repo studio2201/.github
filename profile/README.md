@@ -73,7 +73,7 @@ Five fail-closed supply-chain & post-quantum security gates written in **pure `s
 | [**Canary**](https://github.com/studio2201/canary) | *Negative failure testbed proving every gate fails closed* | — | [studio2201.com/canary](https://studio2201.com/canary) |
 
 ```bash
-curl -fsSL https://studio2201.com/install.sh | sh -s all && studio2201 check
+cargo install --git https://github.com/studio2201/cli && studio2201 install all && studio2201 check
 ```
 
 ```yaml
