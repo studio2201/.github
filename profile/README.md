@@ -11,7 +11,7 @@ Independent engineering studio by [@UberMetroid](https://github.com/UberMetroid)
 - **[Grid](https://github.com/studio2201/grid)** — Alphabetical app grid and auto-folder organizer ([site](https://studio2201.github.io/grid/)).
 - **[Desk](https://github.com/studio2201/desk)** — Native Wayland desktop icons ([site](https://studio2201.github.io/desk/)).
 - **[Tray](https://github.com/studio2201/tray)** — Top-bar system tray and AppIndicator icons ([site](https://studio2201.github.io/tray/)).
-- **[Sonar](https://github.com/studio2201/sonar)** — 8-bit stereo corner audio visualizer ([site](https://studio2201.github.io/sonar/)).
+- **[Agent](https://github.com/studio2201/agent)** — Top-bar button and `Super+Space` launcher for `ooda-ocode` agent mode.
 - **[rig](https://github.com/studio2201/rig)** — Suite CLI to pack, install, verify, and sync the GNOME extensions.
 
 ## Rust CI/CD Actions
